@@ -1,0 +1,7 @@
+models/*.pt
+runs/
+exports/*.jpg
+uploads/*
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
